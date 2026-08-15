@@ -12,7 +12,6 @@ public class ListIteratorPractice {
         v.add(56);
         v.add(346);
         v.add(23);
-
         ListIterator<Integer> li = v.listIterator();
         li.add(243433);
         while (li.hasNext()) {
