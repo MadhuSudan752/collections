@@ -7,7 +7,7 @@ import java.util.List;
 public class AddToArrayFormOfInteger {
     public static void main(String[] args) {
         int[] array = new int[] { 1, 2, 0, 0 };
-        int k = 34;
+        int k = 36;
         int total = 0;
 
         for (int i : array) {

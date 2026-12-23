@@ -9,6 +9,7 @@ public class MergeSort {
 		int[] arr = { 8, 7, 6, 5, 4 };
 
 		MergeSort.devide(arr);
+		System.out.println(Arrays.toString(arr));
 
 	}
 
@@ -30,10 +31,33 @@ public class MergeSort {
 		}
 
 		devide(leftArray);
-		System.out.println(Arrays.toString(leftArray));
+		System.out.println("Left side array : " + Arrays.toString(leftArray));
 
 		devide(rightArray);
-		System.out.println(Arrays.toString(rightArray));
+		System.out.println("Right side array" + Arrays.toString(rightArray));
+
+		merge(arr, leftArray, rightArray);
+
+	}
+
+	static void merge(int[] arr, int[] leftArray, int[] rightArray) {
+
+		int i = 0, j = 0, k = 0;
+
+		while (i < leftArray.length && j < rightArray.length) {
+			
+			if (leftArray[i] > rightArray[j]) {
+				arr[k++] = rightArray[j++];
+			} else
+				arr[k++] = leftArray[i++];
+		}
+
+		while (i < leftArray.length) {
+			arr[k++] = leftArray[i++];
+		}
+		while (j < rightArray.length) {
+			arr[k++] = rightArray[i++];
+		}
 
 	}
 

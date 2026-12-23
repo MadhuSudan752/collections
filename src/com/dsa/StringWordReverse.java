@@ -38,7 +38,7 @@ public class StringWordReverse {
 
 		System.out.println(name);
 		
-		String[] str= {"madhy","sudan"," "," ","","bms"};
+		String[] str= {"madhu","sudan"," "," ","","bms"};
 		
 		System.out.println(str[4]);
 		
